@@ -1,0 +1,57 @@
+<h1 align="center">Hi 👋, I'm M Novryanda Reza</h1>
+<p align="center">💻 Passionate Fullstack Developer | 🎯 Focused on Web & Mobile | 📍 Indonesia</p>
+
+---
+
+### 📫 Connect with me:
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/eja_reza5)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-novryanda-reza/)
+<p align="center">I'm a passionate fullstack developer with a focus on web and mobile applications. I love creating clean and efficient code, and I'm always eager to learn new technologies.</p>
+
+---
+
+### 🛠 Tech Stack:
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+---
+
+### 📈 GitHub Stats:
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=novryanda&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</p>
+
+### 🔥 Most Used Languages:
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=novryanda&theme=radical&hide_border=false&layout=compact" alt="Top Languages" />
+</p>
+
+---
+
+### 📌 Currently Learning:
+- 🚀 Jetpack Compose & Kotlin for Android
+- 📊 Data Analysis & Visualization
+- 🧠 Machine Learning for Fun
+- 🌐 Web Development
+
+---
+
+### ❤️ Fun Facts:
+- 🛠 I love building clean UIs and useful tools
+- 🎧 I code better with music
+- 🌍 Open to collaboration on cool projects!
+
+---
+
+<p align="center">Thanks for visiting! ⭐️</p>
+
