@@ -31,20 +31,26 @@
 
 ---
 
-### 📈 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=novryanda&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-</p>
+### 📊 My Coding Stats
 
-### ⏰ WakaTime Stats:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=rezngoding&theme=radical&hide_border=false" alt="WakaTime Stats" />
-</p>
+<div align="center">
 
-### 🔥 Most Used Languages:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=novryanda&theme=radical&hide_border=false&layout=compact" alt="Top Languages" />
-</p>
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=novryanda&show_icons=true&theme=radical&hide_border=true&border_radius=20&include_all_commits=true&count_private=true" height="180" alt="GitHub Stats" />
+
+  <!-- GitHub Streak Stats -->
+  <img src="https://streak-stats.demolab.com?user=novryanda&theme=radical&hide_border=true&border_radius=20" height="180" alt="GitHub Streak" />
+
+  <!-- GitHub Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=novryanda&theme=radical&hide_border=true&layout=compact&border_radius=20" height="180" alt="Top Languages" />
+
+  <!-- WakaTime Stats -->
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=rezngoding&theme=radical&hide_border=true&border_radius=20" height="180" alt="WakaTime Stats" />
+
+  <!-- GitHub Trophy -->
+  <img src="https://github-profile-trophy.vercel.app/?username=novryanda&theme=radical&margin-w=10&margin-h=10&no-bg=true&no-frame=true&column=4" alt="Trophy" />
+
+</div>
 
 ---
 
