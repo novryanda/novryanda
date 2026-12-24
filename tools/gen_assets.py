@@ -111,7 +111,6 @@ def banner():
     w.append(f'<path d="M{x1},{132} h-58 M{x1-32},{132} v-16 M{x1-32},{132} v18" stroke="{MAGENTA}" stroke-width="1.2" fill="none" opacity="0.5"/>')
     w.append(f'<circle cx="{x1-32}" cy="{132}" r="2.4" fill="{MAGENTA}" opacity="0.7"/>')
     # HUD corner labels
-    w.append(txt(x0+12, y0+20, "// NOVRYANDA // v2.0", 9.5, MUTED, ls="2", family=MONO))
     w.append(txt(x1-12, y0+20, "SYS.STATUS: ONLINE", 9.5, CYAN2, "end", ls="2", family=MONO))
     dot_x = (x1 - 12) - (len("SYS.STATUS: ONLINE") * (9.5 * 0.62 + 2)) - 10
     w.append(f'<rect class="dot" x="{dot_x:.0f}" y="{y0+12}" width="6" height="6" rx="1.5" fill="#22C55E"/>')
@@ -230,7 +229,7 @@ def tech_stack():
              '<stop offset="1" stop-color="#EC4899" stop-opacity="0.85"/>'
              '</linearGradient></defs>')
     w.append(txt(425, 26, "TECH STACK", 12.5, CYAN, "middle", "600", "4", MONO))
-    w.append(txt(425, 40, "// frontend \u2022 backend \u2022 mobile & tools \u2022 devops & ai", 9.5, MUTED, "middle", "400", "2", MONO))
+    w.append(txt(425, 40, "frontend \u2022 backend \u2022 mobile & tools \u2022 devops & ai", 9.5, MUTED, "middle", "400", "2", MONO))
 
     cards = [
         ("FRONTEND", CYAN, [("html5","HTML5","#FF6B35"),("css3","CSS3","#38BDF8"),("javascript","JavaScript","#F7DF1E"),

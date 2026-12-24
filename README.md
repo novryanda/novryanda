@@ -52,8 +52,11 @@
 </p>
 </details>
 
+<!-- Now Playing — klik untuk memutar musik (lofi/synthwave radio) -->
 <p align="center">
-  <img src="./assets/now-playing.svg" width="850" alt="Currently playing: Synthwave & Lo-Fi Beats" />
+  <a href="https://www.youtube.com/watch?v=jfKfPfyJRdk">
+    <img src="./assets/now-playing.svg" width="850" alt="Currently Playing: Synthwave & Lo-Fi Beats — klik untuk memutar" />
+  </a>
 </p>
 
 <p align="center">

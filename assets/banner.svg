@@ -22,7 +22,6 @@
 <circle cx="92" cy="96" r="2.4" fill="#00F0FF" opacity="0.7"/>
 <path d="M828,132 h-58 M796,132 v-16 M796,132 v18" stroke="#EC4899" stroke-width="1.2" fill="none" opacity="0.5"/>
 <circle cx="796" cy="132" r="2.4" fill="#EC4899" opacity="0.7"/>
-<text x="34" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#94A3B8" text-anchor="start" font-weight="400" letter-spacing="2" opacity="1">// NOVRYANDA // v2.0</text>
 <text x="816" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#38BDF8" text-anchor="end" font-weight="400" letter-spacing="2" opacity="1">SYS.STATUS: ONLINE</text>
 <rect class="dot" x="664" y="26" width="6" height="6" rx="1.5" fill="#22C55E"/>
 <text x="425" y="88" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="40" fill="#00F0FF" text-anchor="middle" font-weight="700" letter-spacing="5" opacity="0.35">M. NOVRYANDA REZA</text><text x="425" y="88" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="40" fill="#F8FAFC" text-anchor="middle" font-weight="700" letter-spacing="5" opacity="1">M. NOVRYANDA REZA</text>
