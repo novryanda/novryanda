@@ -71,8 +71,6 @@ def head(h, aria):
 css = """
 .cursor { animation: blink 1.05s steps(2,start) infinite; }
 @keyframes blink { to { visibility: hidden; } }
-.eq { transform-box: fill-box; transform-origin: 50% 100%; animation: eqb 1.1s ease-in-out infinite; }
-@keyframes eqb { 0%,100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
 .glowc { filter: url(#glowc); }
 .dot { animation: pulse 2.2s ease-in-out infinite; }
 @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
@@ -270,33 +268,9 @@ def tech_stack():
     open(os.path.join(ASSETS, "tech-stack.svg"), "w", encoding="utf-8").write("\n".join(w))
 
 # =====================================================================
-# 6. now-playing.svg
+# 6. REMOVED — now-playing.svg (user decision: replace with snake)
 # =====================================================================
-H, ARIA = 68, "currently playing"
-def now_playing():
-    H, ARIA = 68, "currently playing"
-    w = []
-    w.append(head(H, ARIA))
-    w.append('<defs><linearGradient id="ng" x1="0" y1="0" x2="1" y2="0">'
-             '<stop offset="0" stop-color="#00F0FF"/><stop offset="1" stop-color="#EC4899"/>'
-             '</linearGradient></defs>')
-    w.append(rrect(12, 8, 826, 52, 10, SURFACE, None, 1.3, "ng"))
-    # music note (lucide-style)
-    w.append(f'<g transform="translate(30,22)" fill="none" stroke="{CYAN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-             '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></g>')
-    w.append(f'<text x="58" y="40" font-family="{MONO}" font-size="12.5" fill="{TEXT}">'
-             '<tspan fill="#EC4899" font-weight="600">Currently Playing: </tspan>'
-             '<tspan fill="#F8FAFC">Synthwave &amp; Lo-Fi Beats \u2022 Active Coding Session</tspan></text>')
-    # equalizer
-    bx = 758
-    heights = [26, 38, 30, 40, 24]
-    delays = ["0s", "0.18s", "0.36s", "0.1s", "0.28s"]
-    colors = [CYAN, MAGENTA, PURPLE, CYAN2, MAGENTA]
-    for i, (hgt, dly, col) in enumerate(zip(heights, delays, colors)):
-        w.append(f'<rect class="eq" x="{bx + i*16}" y="{60 - hgt}" width="9" height="{hgt}" rx="2" fill="{col}" '
-                 f'opacity="0.9" style="animation-delay:{dly}"/>')
-    w.append('</svg>')
-    open(os.path.join(ASSETS, "now-playing.svg"), "w", encoding="utf-8").write("\n".join(w))
+
 
 # =====================================================================
 # 7. footer.svg
@@ -329,6 +303,6 @@ if __name__ == "__main__":
     buttons()
     about_terminal()
     tech_stack()
-    now_playing()
+    # now-playing removed (replaced by contribution snake in README)
     footer()
     print("generated", len(os.listdir(ASSETS)), "files in", ASSETS)
