@@ -30,12 +30,13 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
-            echo "no new day — nothing to commit"
+          DATE=$(date -u +%Y-%m-%d)
+          [ -f "daily/$DATE.md" ] || { echo "no new day — nothing to commit"; exit 0; }
+          git add "daily/$DATE.md"
+          if git diff --cached --quiet; then
+            echo "log already committed"
             exit 0
           fi
-          DATE=$(date -u +%Y-%m-%d)
-          git add "daily/$DATE.md"
           git commit -q -m "📅 daily activity: $DATE"
           git add "daily/$DATE.json"
           git commit -q -m "📦 repo snapshot: $DATE"
