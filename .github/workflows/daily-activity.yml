@@ -1,0 +1,42 @@
+name: daily-activity
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # 02:00 UTC = 09:00 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate daily artifacts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/daily_activity.py
+
+      - name: Commit log + snapshot
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "no new day — nothing to commit"
+            exit 0
+          fi
+          DATE=$(date -u +%Y-%m-%d)
+          git add "daily/$DATE.md"
+          git commit -q -m "📅 daily activity: $DATE"
+          git add "daily/$DATE.json"
+          git commit -q -m "📦 repo snapshot: $DATE"
+          git push
