@@ -56,7 +56,3 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/novryanda/novryanda/output/github-contribution-grid-snake-dark.svg" width="850" alt="Contribution snake — novryanda" />
 </p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="850" alt="// TERMINAL DISCONNECTED — KEEP CODING, KEEP EXPLORING" />
-</p>

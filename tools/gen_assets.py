@@ -273,29 +273,9 @@ def tech_stack():
 
 
 # =====================================================================
-# 7. footer.svg
+# 7. REMOVED — footer.svg (user decision)
 # =====================================================================
-H, ARIA = 46, "footer"
-def footer():
-    H, ARIA = 46, "footer"
-    w = []
-    w.append(head(H, ARIA))
-    w.append('<defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">'
-             '<stop offset="0" stop-color="#00F0FF" stop-opacity="0.0"/>'
-             '<stop offset="0.22" stop-color="#00F0FF" stop-opacity="0.6"/>'
-             '<stop offset="0.5" stop-color="#EC4899" stop-opacity="0.95"/>'
-             '<stop offset="0.78" stop-color="#00F0FF" stop-opacity="0.6"/>'
-             '<stop offset="1" stop-color="#00F0FF" stop-opacity="0.0"/>'
-             '</linearGradient></defs>')
-    w.append(f'<line x1="24" y1="23" x2="150" y2="23" stroke="#EC4899" stroke-width="1.8" opacity="0.55"/>')
-    w.append(f'<line x1="700" y1="23" x2="826" y2="23" stroke="#EC4899" stroke-width="1.8" opacity="0.55"/>')
-    w.append(f'<line x1="24" y1="18" x2="24" y2="28" stroke="{CYAN}" stroke-width="1.5" opacity="0.8"/>')
-    w.append(f'<line x1="826" y1="18" x2="826" y2="28" stroke="{CYAN}" stroke-width="1.5" opacity="0.8"/>')
-    w.append('<polygon points="150,19 154,23 150,27 146,23" fill="#EC4899" opacity="0.95"/>')
-    w.append('<polygon points="700,19 704,23 700,27 696,23" fill="#EC4899" opacity="0.95"/>')
-    w.append(txt(425, 27, "// < TERMINAL DISCONNECTED > KEEP CODING, KEEP EXPLORING", 11, "#64748B", "middle", "400", "2", MONO))
-    w.append('</svg>')
-    open(os.path.join(ASSETS, "footer.svg"), "w", encoding="utf-8").write("\n".join(w))
+
 
 if __name__ == "__main__":
     banner()
@@ -303,6 +283,5 @@ if __name__ == "__main__":
     buttons()
     about_terminal()
     tech_stack()
-    # now-playing removed (replaced by contribution snake in README)
-    footer()
+    # now-playing & footer removed (user decisions)
     print("generated", len(os.listdir(ASSETS)), "files in", ASSETS)
