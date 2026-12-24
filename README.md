@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/m-novryanda-reza/">
+  <a href="https://www.linkedin.com/in/mnovryandareza/">
     <img src="./assets/btn-linkedin.svg" width="150" height="46" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/eja_reza5">
@@ -35,7 +35,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="850" alt="tech stack — frontend, backend, mobile & tools" />
+  <img src="./assets/tech-stack.svg" width="850" alt="tech stack — frontend, backend, mobile & tools, devops & AI" />
 </p>
 
 <!-- GitHub Analytics — auto-generated daily by .github/workflows/update-stats.yml -->

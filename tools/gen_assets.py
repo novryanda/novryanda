@@ -36,11 +36,14 @@ def txt(x, y, s, size, fill, anchor="start", weight="400", ls="0", family=SANS, 
             f'fill="{fill}" text-anchor="{anchor}" font-weight="{weight}" '
             f'letter-spacing="{ls}" opacity="{opacity}">{esc(s)}</text>')
 
+ICON_VB = {"dokploy": 600}  # non-24 viewBox icons
+
 def icon(name, x, y, size, color, opacity="1"):
     d = ICONS.get(name, "")
     if not d:
         return ""
-    sc = size / 24.0
+    vb = ICON_VB.get(name, 24)
+    sc = size / vb
     return (f'<g transform="translate({x},{y}) scale({sc})" opacity="{opacity}">'
             f'<path fill="{color}" d="{d}"/></g>')
 
@@ -214,7 +217,7 @@ def about_terminal():
     open(os.path.join(ASSETS, "about-terminal.svg"), "w", encoding="utf-8").write("\n".join(w))
 
 # =====================================================================
-# 5. tech-stack.svg  (bento 3 columns)
+# 5. tech-stack.svg  (bento 4 columns)
 # =====================================================================
 H, ARIA = 306, "tech stack"
 def tech_stack():
@@ -227,7 +230,7 @@ def tech_stack():
              '<stop offset="1" stop-color="#EC4899" stop-opacity="0.85"/>'
              '</linearGradient></defs>')
     w.append(txt(425, 26, "TECH STACK", 12.5, CYAN, "middle", "600", "4", MONO))
-    w.append(txt(425, 40, "// frontend \u2022 backend \u2022 mobile & tools", 9.5, MUTED, "middle", "400", "2", MONO))
+    w.append(txt(425, 40, "// frontend \u2022 backend \u2022 mobile & tools \u2022 devops & ai", 9.5, MUTED, "middle", "400", "2", MONO))
 
     cards = [
         ("FRONTEND", CYAN, [("html5","HTML5","#FF6B35"),("css3","CSS3","#38BDF8"),("javascript","JavaScript","#F7DF1E"),
@@ -237,24 +240,32 @@ def tech_stack():
                               ("fastapi","FastAPI","#10B981"),("firebase","Firebase","#FFA000"),("postgresql","PostgreSQL","#4CC9F0")]),
         ("MOBILE & TOOLS", PURPLE, [("android","Android","#3DDC84"),("kotlin","Kotlin","#A78BFA"),("openjdk","Java","#F97316"),
                                     ("git","Git","#F05032"),("docker","Docker","#22D3EE"),("visualstudiocode","VS Code","#38BDF8")]),
+        ("DEVOPS & AI", CYAN2, [("cloudflare","Cloudflare","#F38020"),("tailscale","Tailscale","#A78BFA"),("dokploy","Dokploy","#60A5FA"),
+                                ("githubactions","GitHub|Actions","#8B5CF6"),("openai","OpenAI","#10A37F"),("langchain","LangChain","#2DD4BF")]),
     ]
-    cw, gap, cy0, ch = 260, 17, 52, 240
+    cw, gap, cy0, ch = 195, 14, 52, 240
     cx = 14
     for title, accent, items in cards:
         w.append(rrect(cx, cy0, cw, ch, 14, SURFACE, None, 1.3, "tg"))
-        w.append(txt(cx + cw/2, cy0 + 30, title, 11.5, accent, "middle", "600", "3", MONO))
-        w.append(f'<line x1="{cx+cw/2-22}" y1="{cy0+38}" x2="{cx+cw/2+22}" y2="{cy0+38}" stroke="{accent}" stroke-width="1.6" opacity="0.9"/>')
-        cols, rows_n = 3, math.ceil(len(items)/3)
+        w.append(txt(cx + cw/2, cy0 + 30, title, 11, accent, "middle", "600", "2.5", MONO))
+        w.append(f'<line x1="{cx+cw/2-20}" y1="{cy0+38}" x2="{cx+cw/2+20}" y2="{cy0+38}" stroke="{accent}" stroke-width="1.6" opacity="0.9"/>')
+        cols = 3
         cell_w = cw / 3
-        icon_size = 23
+        icon_size = 22
         row_y0 = cy0 + 62
         row_h = 62
-        for i, (slug, label, color) in enumerate(items):
+        for i, item in enumerate(items):
+            slug, label, color = item[0], item[1], item[2]
             r, c = divmod(i, 3)
             icx = cx + cell_w * c + cell_w/2
             iy = row_y0 + r * row_h
             w.append(icon(slug, icx - icon_size/2, iy, icon_size, color))
-            w.append(txt(icx, iy + icon_size + 14, label, 9.5, "#9FB0C8", "middle", "400", "0", MONO))
+            if "|" in label:
+                l1, l2 = label.split("|")
+                w.append(txt(icx, iy + icon_size + 12, l1, 9, "#9FB0C8", "middle", "400", "0", MONO))
+                w.append(txt(icx, iy + icon_size + 23, l2, 9, "#9FB0C8", "middle", "400", "0", MONO))
+            else:
+                w.append(txt(icx, iy + icon_size + 14, label, 9, "#9FB0C8", "middle", "400", "0", MONO))
         cx += cw + gap
     w.append('</svg>')
     open(os.path.join(ASSETS, "tech-stack.svg"), "w", encoding="utf-8").write("\n".join(w))
