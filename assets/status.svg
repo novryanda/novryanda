@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 96" width="850" height="96" role="img" aria-label="dev profile status">
+<style>
+
+.cursor { animation: blink 1.05s steps(2,start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+.eq { transform-box: fill-box; transform-origin: 50% 100%; animation: eqb 1.1s ease-in-out infinite; }
+@keyframes eqb { 0%,100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+.glowc { filter: url(#glowc); }
+.dot { animation: pulse 2.2s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+
+</style>
+<rect width="850" height="96" fill="#0D1117"/>
+
+<defs><linearGradient id="sgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
+<rect x="12" y="8" width="826" height="80" rx="10" fill="#121826" opacity="0.9" stroke="url(#sgrad)" stroke-width="1.3"/>
+<text x="28" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13.5" fill="#F8FAFC"><tspan fill="#00F0FF" font-weight="600">$ </tspan><tspan fill="#F8FAFC">npx dev-profile --status: </tspan><tspan fill="#38BDF8">"Building high-performance web &amp; mobile applications"</tspan><tspan class="cursor" fill="#00F0FF" font-weight="700"> _</tspan></text>
+<g><rect x="28" y="52" width="55.0" height="22" rx="11.0" fill="#0F1522" stroke="#00F0FF" stroke-width="1"/><text x="55.5" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">React</text></g>
+<g><rect x="91.0" y="52" width="67.4" height="22" rx="11.0" fill="#0F1522" stroke="#EC4899" stroke-width="1"/><text x="124.7" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">Next.js</text></g>
+<g><rect x="166.4" y="52" width="67.4" height="22" rx="11.0" fill="#0F1522" stroke="#7C3AED" stroke-width="1"/><text x="200.10000000000002" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">Node.js</text></g>
+<g><rect x="241.8" y="52" width="61.2" height="22" rx="11.0" fill="#0F1522" stroke="#38BDF8" stroke-width="1"/><text x="272.40000000000003" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">Python</text></g>
+<g><rect x="311.0" y="52" width="67.4" height="22" rx="11.0" fill="#0F1522" stroke="#EC4899" stroke-width="1"/><text x="344.7" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">FastAPI</text></g>
+<g><rect x="386.4" y="52" width="61.2" height="22" rx="11.0" fill="#0F1522" stroke="#7C3AED" stroke-width="1"/><text x="417.0" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">Kotlin</text></g>
+<g><rect x="455.59999999999997" y="52" width="67.4" height="22" rx="11.0" fill="#0F1522" stroke="#00F0FF" stroke-width="1"/><text x="489.29999999999995" y="66.4" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10" fill="#C9D6EA" text-anchor="middle" font-weight="500" letter-spacing="0" opacity="1">Android</text></g>
+</svg>
