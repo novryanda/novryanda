@@ -27,7 +27,7 @@
 <rect x="514" y="52" width="322" height="336" rx="14" fill="#121826" stroke="url(#bd)" stroke-width="1.3"/>
 <text x="675.0" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.5" fill="#00F0FF" text-anchor="middle" font-weight="600" letter-spacing="3">TOP LANGUAGES</text>
 <circle cx="675.0" cy="180" r="58" fill="none" stroke="#1A2233" stroke-width="16"/>
-<circle cx="675.0" cy="180" r="58" fill="none" stroke="#00F0FF" stroke-width="16" stroke-dasharray="321.79 42.64" stroke-dashoffset="-0.00" transform="rotate(-90 675.0 180)"/>
+<circle cx="675.0" cy="180" r="58" fill="none" stroke="#00F0FF" stroke-width="16" stroke-dasharray="321.79 42.63" stroke-dashoffset="-0.00" transform="rotate(-90 675.0 180)"/>
 <circle cx="675.0" cy="180" r="58" fill="none" stroke="#EC4899" stroke-width="16" stroke-dasharray="30.75 333.67" stroke-dashoffset="-323.79" transform="rotate(-90 675.0 180)"/>
 <circle cx="675.0" cy="180" r="58" fill="none" stroke="#7C3AED" stroke-width="16" stroke-dasharray="2.17 362.25" stroke-dashoffset="-356.54" transform="rotate(-90 675.0 180)"/>
 <circle cx="675.0" cy="180" r="58" fill="none" stroke="#38BDF8" stroke-width="16" stroke-dasharray="1.16 363.26" stroke-dashoffset="-360.71" transform="rotate(-90 675.0 180)"/>
@@ -66,8 +66,8 @@
 <rect x="440" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="480" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="520" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="560" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="600" y="406.0" width="36" height="24.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="640" y="419.1" width="36" height="10.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="560" y="406.0" width="36" height="24.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="600" y="417.6" width="36" height="12.4" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="640" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <text x="822" y="421" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#00F0FF" text-anchor="end">current streak: 2d</text>
 </svg>
