@@ -21,9 +21,9 @@
 <text x="48" y="269" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="21" fill="#F8FAFC" font-weight="600">78</text>
 <rect x="34" y="294" width="444" height="80" rx="10" fill="#0E1420" stroke="#1E293B" stroke-width="1"/>
 <text x="48" y="313" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="8.5" fill="#94A3B8" letter-spacing="1.5">ACTIVITY • 12 WEEKS</text>
-<polygon points="50,362 50.0,362.0 87.5,362.0 124.9,362.0 162.4,362.0 199.8,362.0 237.3,362.0 274.7,362.0 312.2,362.0 349.6,362.0 387.1,362.0 424.5,362.0 462.0,328.0 462,362" fill="url(#area)"/>
-<polyline points="50.0,362.0 87.5,362.0 124.9,362.0 162.4,362.0 199.8,362.0 237.3,362.0 274.7,362.0 312.2,362.0 349.6,362.0 387.1,362.0 424.5,362.0 462.0,328.0" fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="462.0" cy="328.0" r="3.2" fill="#00F0FF"/>
+<polygon points="50,362 50.0,362.0 87.5,362.0 124.9,362.0 162.4,362.0 199.8,362.0 237.3,362.0 274.7,362.0 312.2,362.0 349.6,362.0 387.1,362.0 424.5,328.0 462.0,360.6 462,362" fill="url(#area)"/>
+<polyline points="50.0,362.0 87.5,362.0 124.9,362.0 162.4,362.0 199.8,362.0 237.3,362.0 274.7,362.0 312.2,362.0 349.6,362.0 387.1,362.0 424.5,328.0 462.0,360.6" fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="462.0" cy="360.6" r="3.2" fill="#00F0FF"/>
 <rect x="514" y="52" width="322" height="336" rx="14" fill="#121826" stroke="url(#bd)" stroke-width="1.3"/>
 <text x="675.0" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="10.5" fill="#00F0FF" text-anchor="middle" font-weight="600" letter-spacing="3">TOP LANGUAGES</text>
 <circle cx="675.0" cy="180" r="58" fill="none" stroke="#1A2233" stroke-width="16"/>
@@ -64,10 +64,10 @@
 <rect x="360" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="400" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="440" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="480" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="520" y="406.0" width="36" height="24.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="560" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="600" y="418.1" width="36" height="11.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="480" y="406.0" width="36" height="24.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="520" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="560" y="416.1" width="36" height="13.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="600" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="640" y="419.0" width="36" height="11.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<text x="822" y="421" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#00F0FF" text-anchor="end">current streak: 4d</text>
+<text x="822" y="421" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#00F0FF" text-anchor="end">current streak: 5d</text>
 </svg>
