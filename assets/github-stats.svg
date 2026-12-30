@@ -62,12 +62,12 @@
 <rect x="280" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="320" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="360" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="400" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="440" y="406.0" width="36" height="24.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="480" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="520" y="416.1" width="36" height="13.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="560" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<rect x="600" y="418.6" width="36" height="11.4" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="400" y="406.0" width="36" height="24.0" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="440" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="480" y="416.1" width="36" height="13.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="520" y="417.1" width="36" height="12.9" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="560" y="418.6" width="36" height="11.4" rx="2" fill="#00F0FF" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
+<rect x="600" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
 <rect x="640" y="420.0" width="36" height="10.0" rx="2" fill="#33435E" opacity="0.95" stroke="#1A2233" stroke-width="0.5"/>
-<text x="822" y="421" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#00F0FF" text-anchor="end">current streak: 5d</text>
+<text x="822" y="421" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="9.5" fill="#00F0FF" text-anchor="end">current streak: 0d</text>
 </svg>
